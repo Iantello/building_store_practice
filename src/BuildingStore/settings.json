@@ -1,0 +1,4 @@
+{
+  "storeName": "Строительный магазин",
+  "connectionString": "Server=(localdb)\\PpegBuildingPractice;Database=BuildingStorePractice;Integrated Security=true;Encrypt=false;Connect Timeout=4"
+}
